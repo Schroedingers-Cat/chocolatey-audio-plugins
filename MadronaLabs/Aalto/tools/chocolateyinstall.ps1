@@ -1,6 +1,6 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64      = 'https://madronalabs.com/media/aalto/AaltoInstaller1.9.4.exe'
+$url64      = 'https://nyc3.digitaloceanspaces.com/madronalabs/installers/aalto/Aalto2.0.2.exe'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
@@ -11,7 +11,7 @@ $packageArgs = @{
   softwareName   = 'Aalto version*'
 
   checksumType64 = 'sha256'
-  checksum64     = '4679B6EDD6F6D0F4772C53ED16E5057D9A63644F071D73B4FEF061BC083F8AC8'
+  checksum64     = '829064aeedece963a97bcb3d5def018f3f159af5a2ba6381389cec8886d8c96d'
   silentArgs     = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-' # Inno Setup
   validExitCodes = @(0)
 }
