@@ -1,6 +1,6 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64      = 'https://www.meldaproduction.com/downloads/down?name=MPluginManager_03_03_setup.exe&platform=win&version=03.03&mirror=bunnycdn&url=https%3A%2F%2Fmeldaproduction.b-cdn.net%2Fdownload%2Fmpluginmanager%2FMPluginManager_03_03_setup.exe&checksum=a7c51387e92d5d8c9dd89ddf75b02d3d5d782b76'
+$url64      = 'https://www.meldaproduction.com/downloads/down?name=MPluginManager_03_04_setup.exe&platform=win&version=03.04&mirror=bunnycdn&url=https%3A%2F%2Fmeldaproduction.b-cdn.net%2Fdownload%2Fmpluginmanager%2FMPluginManager_03_04_setup.exe&checksum=d9fe14fbfa2d3cad1ca16dbb56ec18896015f582'
 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
@@ -9,7 +9,7 @@ $packageArgs = @{
   url           = $url
   url64bit      = $url64
   softwareName  = 'MPluginManager*'
-  checksum64    = 'b56916cdacb309f46098d08892c55499e6bbb3c741df22fdf357080780ded0ff'
+  checksum64    = 'd45ea5c80c8b5df0a6a08d3a2e2816ae5686b8c41c761fa4dde0b881a1fc8ab4'
   checksumType64= 'sha256'
   silentArgs   = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-'
   validExitCodes= @(0)
