@@ -2,9 +2,9 @@
 
 $packageName= 'Bitwig'
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64  = 'https://www.bitwig.com/dl/Bitwig%20Studio/6.1.7/installer_windows/'
-$checksum64 = 'e7d800530ff01fabbdbfcb39c64f68a5456a9be4141bae2133722905fe138000'
-$publicVersion = '6.1.7'
+$url64  = 'https://www.bitwig.com/dl/Bitwig%20Studio/6.1.10/installer_windows/'
+$checksum64 = '4b0288bb9c440646d2a50dd6c91f3bcbb1c4c0a8f677a3c1a1838b096889e7e2'
+$publicVersion = '6.1.10'
 
 # Uninstall prevously installed version (only if via chocolatey)
 $versionToUninstall = Get-EnvironmentVariable -Name 'CHOCO_PACKAGE_VERSION_BITWIG_STUDIO' -Scope User
