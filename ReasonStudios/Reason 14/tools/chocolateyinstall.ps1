@@ -3,10 +3,10 @@ $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $unzipPath  = Join-Path -Path $toolsDir -ChildPath "ReasonInstaller"
 New-Item -Path $unzipPath -ItemType Directory -Force
 
-$url64 = 'https://cdn.reasonstudios.com/update/Stable/Reason_1410_d100-Stable-886-Win.zip'
-$url64NoSB = 'https://cdn.reasonstudios.com/update/Stable/Reason_1410_d100-Stable-886-without_soundbanks-Win.zip'
-$checksum64 = '974c1a31fe6db07f5f5856803350374922e3e5183bc260a35d7a9ec0f8c22d73'
-$checksum64NoSB = '9b5a701bcd101963c057e3709bb59e9b9600da41cdf74e51a22cdef577de611a'
+$url64 = 'https://cdn.reasonstudios.com/update/Stable/Reason_1420_d257-Stable-938-Win.zip'
+$url64NoSB = 'https://cdn.reasonstudios.com/update/Stable/Reason_1420_d257-Stable-938-without_soundbanks-Win.zip'
+$checksum64 = 'eafce23524792bbdbb55ea4a4eb7c8c711b411c6e323b02f5fbeb0b370df08b2'
+$checksum64NoSB = 'ec62df50ac96fa6650fa9b8ab6f84c2a447fba540631ba0bd486a4a8349413f2'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
