@@ -4,8 +4,8 @@ $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $packageName    = 'Acoustica 8'
 $company        = 'Acon Digital'
 $softwareName   = "$company $packageName"
-$checksum       = 'f2a448569f7c0720fc86fc320b5a20476b208f8cb55f14a588a0c145c3d8ca47'
-$url            = 'https://downloads.acondigital.com/Acoustica_Win64_8_0_9.exe'
+$checksum       = 'f61d5e281709e30b6f864873bdf26130519210b54db78f096dfa0e62b023693f'
+$url            = 'https://downloads.acondigital.com/Acoustica_Win64_8_1_4.exe'
 
 # The installer does not have an option for custom VST2 paths but reads defaults from the registry
 function Set-RegValue([string]$Key, [string]$Name, [string]$Value) {
